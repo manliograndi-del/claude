@@ -91,7 +91,7 @@ Fa parte di Intorno a Claude, sito indipendente in italiano su Claude e Anthropi
 
 ## Esempi (2)
 
-- [Storie dei clienti in italiano](https://claude.com/it/customers): La raccolta delle storie dei clienti di Claude tradotte in italiano. (pagina; per professionisti; in italiano; gratis; per chi comincia; voto 3 su 5; ufficiale di Anthropic)
+- [Storie dei clienti in italiano](https://claude.com/it/customers): La raccolta delle storie dei clienti di Claude tradotte in italiano. (catalogo o raccolta; per professionisti; in italiano; gratis; per chi comincia; voto 3 su 5; ufficiale di Anthropic)
 - [Chiedilo all'Intelligenza Artificiale (IA)](https://www.audible.com.au/podcast/Chiedilo-allIntelligenza-Artificiale-IA/episodes/B0F3T6S7MV): 'Chiedilo all'Intelligenza Artificiale', podcast italiano in cui le autrici discutono ogni tema facendo domande a Claude. (video o podcast; per tutti, studenti, professori; in italiano; gratis; per chi comincia; voto 3 su 5)
 
 ## Comunità (17)
