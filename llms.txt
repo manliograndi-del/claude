@@ -1,0 +1,50 @@
+# Intorno a Claude
+
+> Sito indipendente in italiano che raccoglie e ordina quello che c'è su Internet intorno a Claude e ad Anthropic: dove imparare, strumenti pronti, progetti fatti con Claude, comunità, aziende che lo usano e novità. Non è un sito di Anthropic e non è collegato all'azienda.
+
+Questo file è l'indice del sito per chi lo legge con la propria AI. Le sezioni qui sotto sono in testo semplice e contengono gli stessi dati che il sito mostra alle persone nella sua pagina, [index.html](https://manliograndi-del.github.io/claude/index.html).
+
+- Aggiornato il 10 dicembre 2026. Ogni voce ha il link alla pagina originale: per i particolari vale quella.
+- «Ufficiale di Anthropic» vuol dire che la fonte è della casa madre di Claude. Tutte le altre sono di persone e aziende indipendenti.
+- Il voto da 1 a 5 è il giudizio del sito su quanto la fonte serve a chi usa Claude per fare cose.
+- Le sezioni sono scritte in italiano. Molte fonti sono in inglese: ogni riga dice la lingua.
+
+## Sezioni
+
+- [Imparare](https://manliograndi-del.github.io/claude/testo/imparare.md): 383 corsi, guide, video e manuali per imparare a usare Claude, dal voto più alto in giù.
+- [Strumenti](https://manliograndi-del.github.io/claude/testo/strumenti.md): 1.061 skill, plugin, connettori e programmi pronti da usare con Claude, dai più seguiti in giù.
+- [Fatto con Claude](https://manliograndi-del.github.io/claude/testo/fatto-con-claude.md): 212 siti, giochi e applicazioni costruiti con Claude, ognuno con il link per vederlo.
+- [Capire Claude](https://manliograndi-del.github.io/claude/testo/capire-claude.md): 15 temi spiegati per punti, ogni punto con la sua fonte.
+- [Comunità](https://manliograndi-del.github.io/claude/testo/comunita.md): 152 gruppi, forum, incontri e canali dove si parla di Claude.
+- [In Italia](https://manliograndi-del.github.io/claude/testo/in-italia.md): 179 fonti in italiano o che riguardano l'Italia, e le cose da sapere su Claude in Italia.
+- [Chi lo usa](https://manliograndi-del.github.io/claude/testo/chi-lo-usa.md): 299 aziende che raccontano come usano Claude. I titoli delle storie sono in inglese, come gli originali.
+- [Novità](https://manliograndi-del.github.io/claude/testo/novita.md): Le novità ufficiali, le date in arrivo e le notizie su Claude e Anthropic dal 4 dicembre 2026 al 10 dicembre 2026.
+- [Tutte le fonti](https://manliograndi-del.github.io/claude/testo/tutte-le-fonti.md): L'elenco completo: 1.296 fonti su Claude e Anthropic, divise per quello a cui servono e ordinate per voto.
+
+## Dati
+
+- [fonti.json](https://manliograndi-del.github.io/claude/fonti.json): le 1.296 fonti, una per riga. Campi: i numero, n nome, u indirizzo, b descrizione breve, v voto da 1 a 5, a 1 se è ufficiale di Anthropic, t che cosa è (cs corso, vi video o podcast, gu guida o manuale, cd codice, co comunità o evento, ca catalogo o raccolta, ar articoli, al pagina), s a che cosa serve (im imparare, st strumenti, es esempi, pr prodotto, co comunità, no novità, sp stampa, az azienda), p per chi (sv sviluppatori, pr professionisti, st studenti, pf professori, sc scienziati e medici, gr grafici, tt tutti), l lingua (it, en, xx altra), c costo (g gratis, p a pagamento, m in parte), lv livello (p per chi comincia, i medio, e esperti, t tutti), sc 1 se ha la scheda, fm 1 se è ferma o superata.
+- [strumenti.json](https://manliograndi-del.github.io/claude/strumenti.json): i 1.061 strumenti. Campi: r nome su GitHub, u indirizzo, d che cosa fa, t tipo, s stelle, n in quante raccolte è citato, p per chi, uf 2 se è di Anthropic e 1 se lo pubblica chi fa il prodotto a cui si collega.
+- [progetti.json](https://manliograndi-del.github.io/claude/progetti.json): i 212 progetti fatti con Claude. Campi: n nome, d che cosa è, v dove è stato visto, u indirizzo di partenza, ln i link per vederlo (v dal vivo, a anteprima dal codice, f video, p post, s scheda in vetrina, c codice, x non rispondeva), im il nome della figura nella cartella foto.
+- [aziende.json](https://manliograndi-del.github.io/claude/aziende.json): le 299 aziende. Campi: n nome, ti titolo della storia, s settore, pa paese, dim grandezza, pr prodotti usati, ris risultato dichiarato, u indirizzo della storia.
+- [notizie.json](https://manliograndi-del.github.io/claude/notizie.json): le 62 notizie della settimana. Campi: t titolo, u indirizzo, d giorno, n quante testate ne hanno parlato, f quali.
+
+## Optional
+
+Le schede complete delle fonti: di che cosa parla (d), che cosa ci si trova (e), quanto è aggiornata (a), perché vale (w), a che cosa fare attenzione (at), da dove partire (dp). La scheda della fonte numero i sta nel file con le centinaia di i: la 507 è in schede-05.json.
+
+- [schede-00.json](https://manliograndi-del.github.io/claude/schede-00.json)
+- [schede-01.json](https://manliograndi-del.github.io/claude/schede-01.json)
+- [schede-02.json](https://manliograndi-del.github.io/claude/schede-02.json)
+- [schede-03.json](https://manliograndi-del.github.io/claude/schede-03.json)
+- [schede-04.json](https://manliograndi-del.github.io/claude/schede-04.json)
+- [schede-05.json](https://manliograndi-del.github.io/claude/schede-05.json)
+- [schede-06.json](https://manliograndi-del.github.io/claude/schede-06.json)
+- [schede-07.json](https://manliograndi-del.github.io/claude/schede-07.json)
+- [schede-08.json](https://manliograndi-del.github.io/claude/schede-08.json)
+- [schede-09.json](https://manliograndi-del.github.io/claude/schede-09.json)
+- [schede-10.json](https://manliograndi-del.github.io/claude/schede-10.json)
+- [schede-11.json](https://manliograndi-del.github.io/claude/schede-11.json)
+- [schede-12.json](https://manliograndi-del.github.io/claude/schede-12.json)
+- [schede-13.json](https://manliograndi-del.github.io/claude/schede-13.json)
+- [schede-14.json](https://manliograndi-del.github.io/claude/schede-14.json)
