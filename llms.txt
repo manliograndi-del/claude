@@ -1,10 +1,10 @@
-# Intorno a Claude
+# Cose di Claude
 
 > Sito indipendente in italiano che raccoglie e ordina quello che c'è su Internet intorno a Claude e ad Anthropic: dove imparare, strumenti pronti, progetti fatti con Claude, comunità, chi lo usa e novità. Non è un sito di Anthropic e non è collegato all'azienda.
 
 Questo file è l'indice del sito per chi lo legge con la propria AI. Le sezioni qui sotto sono in testo semplice e contengono gli stessi dati che il sito mostra alle persone nella sua pagina, [index.html](https://manliograndi-del.github.io/claude/index.html).
 
-- Aggiornato il 10 dicembre 2026. Ogni voce ha il link alla pagina originale: per i particolari vale quella.
+- Aggiornato il 11 dicembre 2026. Ogni voce ha il link alla pagina originale: per i particolari vale quella.
 - «Ufficiale di Anthropic» vuol dire che la fonte è della casa madre di Claude. Tutte le altre sono di persone e aziende indipendenti.
 - Il voto da 1 a 5 è il giudizio del sito su quanto la fonte serve a chi usa Claude per fare cose.
 - Le sezioni sono scritte in italiano. Molte fonti sono in inglese: ogni riga dice la lingua.

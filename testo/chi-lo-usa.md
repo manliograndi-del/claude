@@ -2,7 +2,7 @@
 
 > Chi usa Claude e come: 45 fonti tra sondaggi, racconti di chi lo usa nel suo mestiere, recensioni e critiche, e 12 storie scelte tra le 299 che Anthropic pubblica sul suo sito.
 
-Fa parte di Intorno a Claude, sito indipendente in italiano su Claude e Anthropic: non è un sito di Anthropic. L'indice di tutto il sito è in [llms.txt](https://manliograndi-del.github.io/claude/llms.txt). Aggiornato il 10 dicembre 2026.
+Fa parte di Cose di Claude, sito indipendente in italiano su Claude e Anthropic: non è un sito di Anthropic. L'indice di tutto il sito è in [llms.txt](https://manliograndi-del.github.io/claude/llms.txt). Aggiornato il 11 dicembre 2026.
 
 ## Quanti lo usano (8)
 

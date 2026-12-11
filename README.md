@@ -1,4 +1,4 @@
-# Intorno a Claude
+# Cose di Claude
 
 Sito indipendente in italiano che raccoglie e ordina quello che c'è su Internet intorno a Claude e ad Anthropic: dove imparare, strumenti pronti, progetti fatti con Claude, comunità, aziende che lo usano e novità.
 

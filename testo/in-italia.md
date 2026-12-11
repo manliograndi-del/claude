@@ -2,7 +2,7 @@
 
 > 179 fonti in italiano o che riguardano l'Italia, e le cose da sapere su Claude in Italia.
 
-Fa parte di Intorno a Claude, sito indipendente in italiano su Claude e Anthropic: non è un sito di Anthropic. L'indice di tutto il sito è in [llms.txt](https://manliograndi-del.github.io/claude/llms.txt). Aggiornato il 10 dicembre 2026.
+Fa parte di Cose di Claude, sito indipendente in italiano su Claude e Anthropic: non è un sito di Anthropic. L'indice di tutto il sito è in [llms.txt](https://manliograndi-del.github.io/claude/llms.txt). Aggiornato il 11 dicembre 2026.
 
 ## Da sapere
 
