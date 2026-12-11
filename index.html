@@ -1559,7 +1559,7 @@ function vCerca() {
   input.focus();
 }
 /* ---------- la prima pagina: la pulsantiera. Nove tasti e uno schermo che a riposo fa passare le notizie più raccontate. */
-var PUL = { B: [], sel: -1, ni: 0, ruota: 0, torna: 0, ultimo: 0 };
+var PUL = { B: [], sel: -1, ni: 0, ruota: 0, torna: 0, ultimo: 0, attesa: 0 };
 function ppTocco() { return window.matchMedia('(hover: none), (max-width: 700px)').matches; }
 function ppFermo() { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
 /* i nove pulsanti: dove portano, il nome, il colore, quante cose ci sono, la spiegazione e tre esempi veri [dove porta, nome, foto] */
@@ -1630,16 +1630,24 @@ vista.addEventListener('click', function (e) {
   var y = e.target.closest('.pul .ky');
   if (y && !y.classList.contains('su')) { e.preventDefault(); ppSezione(+y.dataset.k); ppInVista($('#pp-sch')); }
 });
-vista.addEventListener('mouseover', function (e) {
+/* col mouse un tasto si spiega sullo schermo solo quando il mouse si ferma sopra di lui: così, andando verso lo schermo
+   per cliccare i suoi link, si può passare sopra gli altri tasti senza che lo schermo cambi */
+function ppPunta(e) {
   if (ppTocco()) return;
   var p = e.target.closest('.pul'), y = p && e.target.closest('.ky');
   if (p) clearTimeout(PUL.torna);
-  if (y && PUL.sel !== +y.dataset.k) ppSezione(+y.dataset.k);
-});
+  clearTimeout(PUL.attesa);
+  if (y && PUL.sel !== +y.dataset.k) {
+    var k = +y.dataset.k;
+    PUL.attesa = setTimeout(function () { if (y.matches(':hover')) ppSezione(k); }, 170);
+  }
+}
+vista.addEventListener('mouseover', ppPunta);
+vista.addEventListener('mousemove', function (e) { if (e.target.closest && e.target.closest('.pul .ky')) ppPunta(e); });
 vista.addEventListener('mouseout', function (e) {
   if (ppTocco()) return;
   var p = e.target.closest('.pul');
-  if (p && !(e.relatedTarget && p.contains(e.relatedTarget))) ppRiposo();
+  if (p && !(e.relatedTarget && p.contains(e.relatedTarget))) { clearTimeout(PUL.attesa); ppRiposo(); }
 });
 vista.addEventListener('focusin', function (e) {
   if (ppTocco()) return;
