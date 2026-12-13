@@ -1,0 +1,28 @@
+name: Novità ufficiali
+# Ogni ora legge le pagine pubbliche di Anthropic e aggiorna ufficiali.json. Gratis, senza AI.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ufficiali
+  cancel-in-progress: false
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leggi le novità
+        run: python3 .github/scripts/ufficiali.py
+      - name: Pubblica se è cambiato qualcosa
+        run: |
+          if git diff --quiet -- ufficiali.json && git ls-files --error-unmatch ufficiali.json >/dev/null 2>&1; then echo "niente da pubblicare"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add ufficiali.json
+          git commit -m "Novità ufficiali aggiornate"
+          git pull --rebase origin main
+          git push origin HEAD:main
