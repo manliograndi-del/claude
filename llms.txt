@@ -4,7 +4,7 @@
 
 Questo file è l'indice del sito per chi lo legge con la propria AI. Le sezioni qui sotto sono in testo semplice e contengono gli stessi dati che il sito mostra alle persone nella sua pagina, [index.html](https://manliograndi-del.github.io/claude/index.html).
 
-- Aggiornato il 11 dicembre 2026. Ogni voce ha il link alla pagina originale: per i particolari vale quella.
+- Aggiornato il 13 dicembre 2026. Ogni voce ha il link alla pagina originale: per i particolari vale quella.
 - «Ufficiale di Anthropic» vuol dire che la fonte è della casa madre di Claude. Tutte le altre sono di persone e aziende indipendenti.
 - Il voto da 1 a 5 è il giudizio del sito su quanto la fonte serve a chi usa Claude per fare cose.
 - Le sezioni sono scritte in italiano. Molte fonti sono in inglese: ogni riga dice la lingua.
@@ -18,7 +18,7 @@ Questo file è l'indice del sito per chi lo legge con la propria AI. Le sezioni 
 - [Comunità](https://manliograndi-del.github.io/claude/testo/comunita.md): 152 gruppi, forum, incontri e canali dove si parla di Claude.
 - [In Italia](https://manliograndi-del.github.io/claude/testo/in-italia.md): 179 fonti in italiano o che riguardano l'Italia, e le cose da sapere su Claude in Italia.
 - [Chi lo usa](https://manliograndi-del.github.io/claude/testo/chi-lo-usa.md): Chi usa Claude e come: 45 fonti tra sondaggi, racconti di chi lo usa nel suo mestiere, recensioni e critiche, e 12 storie scelte tra le 299 che Anthropic pubblica sul suo sito.
-- [Novità](https://manliograndi-del.github.io/claude/testo/novita.md): Le novità ufficiali, le date in arrivo e le notizie su Claude e Anthropic dal 4 dicembre 2026 al 10 dicembre 2026.
+- [Novità](https://manliograndi-del.github.io/claude/testo/novita.md): Le novità ufficiali, le date in arrivo e le notizie su Claude e Anthropic dal 7 dicembre 2026 al 13 dicembre 2026.
 - [Tutte le fonti](https://manliograndi-del.github.io/claude/testo/tutte-le-fonti.md): L'elenco completo: 1.296 fonti su Claude e Anthropic, divise per quello a cui servono e ordinate per voto.
 
 ## Dati
@@ -27,7 +27,7 @@ Questo file è l'indice del sito per chi lo legge con la propria AI. Le sezioni 
 - [strumenti.json](https://manliograndi-del.github.io/claude/strumenti.json): i 1.061 strumenti. Campi: r nome su GitHub, u indirizzo, d che cosa fa, t tipo, s stelle, n in quante raccolte è citato, p per chi, uf 2 se è di Anthropic e 1 se lo pubblica chi fa il prodotto a cui si collega, ti titolo breve che dice che cosa fa, rp reparto (per fare che cosa, il primo è il principale), g gruppo dentro il reparto, nm programmi e servizi a cui si collega, an altri assistenti con cui funziona, fm 1 se è fermo o superato, nc 1 se non è fatto per Claude, fa facilità da 1 (anche per chi non programma) a 3 (solo sviluppatori).
 - [progetti.json](https://manliograndi-del.github.io/claude/progetti.json): i 212 progetti fatti con Claude. Campi: n nome, d che cosa è, v dove è stato visto, u indirizzo di partenza, ln i link per vederlo (v dal vivo, a anteprima dal codice, f video, p post, s scheda in vetrina, c codice, x non rispondeva), im il nome della figura nella cartella foto.
 - [aziende.json](https://manliograndi-del.github.io/claude/aziende.json): 12 storie di aziende, scelte tra le 299 che Anthropic pubblica sul suo sito. Campi: n nome, d che cosa fa con Claude, ti titolo originale della storia, s settore, pa paese, dim grandezza, pr prodotti usati, ris risultato dichiarato dall'azienda, u indirizzo della storia, ui indirizzo della storia in italiano.
-- [notizie.json](https://manliograndi-del.github.io/claude/notizie.json): le 62 notizie della settimana. Campi: t titolo, u indirizzo, d giorno, n quante testate ne hanno parlato, f quali.
+- [notizie.json](https://manliograndi-del.github.io/claude/notizie.json): le 76 notizie della settimana. Campi: t titolo, u indirizzo, d giorno, n quante testate ne hanno parlato, f quali.
 
 ## Optional
 
