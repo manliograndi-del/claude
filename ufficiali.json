@@ -1,10 +1,18 @@
 {"righe":[
+["2026-12-14", "Move chats into projects", "changelog", "https://claude.com/changelog/move-chats-into-projects"],
+["2026-12-14", "Model router now available in beta", "changelog", "https://claude.com/changelog/auto-model-router-beta"],
+["2026-12-14", "Ask Claude for a Home Screen widget", "changelog", "https://claude.com/changelog/home-screen-widgets-from-claude"],
 ["2026-12-13", "Claude Code arriva alla versione 2.1.346", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
+["2026-12-13", "Ask about your VS Code terminal", "changelog", "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"],
 ["2026-12-12", "Also shipped this week: December 7–11", "changelog", "https://claude.com/changelog/also-shipped-december-7-2026"],
+["2026-12-11", "Request full Microsoft 365 files", "changelog", "https://claude.com/changelog/request-full-microsoft-365-files"],
 ["2026-12-11", "Dispatch in Claude Cowork is now retired", "changelog", "https://claude.com/changelog/dispatch-is-now-retired"],
 ["2026-12-11", "Claude status page uptime now measured by successful requests", "changelog", "https://claude.com/changelog/status-page-uptime-from-requests"],
 ["2026-12-10", "Updating the alignment and AI R&D risk assessments from our August Risk Report", "Anthropic", "https://www.anthropic.com/news/risk-report-updates"],
+["2026-12-10", "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)", "changelog", "https://claude.com/changelog/desktop-sharepoint-onenote"],
+["2026-12-10", "Organization settings has a new menu", "changelog", "https://claude.com/changelog/new-menu-in-organization-settings"],
 ["2026-12-10", "Claude Duet is out of research preview", "changelog", "https://claude.com/changelog/claude-duet-out-of-research-preview"],
+["2026-12-10", "Claude Desktop adds new AWS and Google Cloud providers", "changelog", "https://claude.com/changelog/desktop-two-new-inference-providers"],
 ["2026-12-10", "Admin API for project tags is now available", "changelog", "https://claude.com/changelog/project-tags-admin-api-beta"],
 ["2026-12-10", "Accept artifact invites with your existing Claude account", "changelog", "https://claude.com/changelog/accept-artifact-invites-existing-account"],
 ["2026-12-09", "Unified Claude now works with your own encryption keys", "changelog", "https://claude.com/changelog/unified-claude-works-with-cmek"],
@@ -30,12 +38,5 @@
 ["2026-11-10", "Anthropic launches roadshow for proposed initial public offering", "Anthropic", "https://www.anthropic.com/news/roadshow-launch"],
 ["2026-11-09", "Introducing Claude Fable 5.2 and Claude Mythos 5.2", "Anthropic", "https://www.anthropic.com/claude-fable-and-mythos-5-2"],
 ["2026-10-28", "AI for Science expands to foundations and research institutions", "Anthropic", "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"],
-["2026-10-27", "Expanding our partnership with GSA to bring Claude to all levels of government", "Anthropic", "https://www.anthropic.com/news/expanding-partnership-gsa"],
-["2026-10-27", "Early progress on accelerating drug development with Claude", "Anthropic", "https://www.anthropic.com/research/early-progress-drug-development"],
-["2026-10-26", "Anthropic files S-1 with the SEC for proposed initial public offering", "Anthropic", "https://www.anthropic.com/news/s1-sec"],
-["2026-10-22", "Open call for guest investigators in the life sciences", "Anthropic", "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"],
-["2026-10-22", "Donating Agent Skills to the Agentic AI Foundation", "Anthropic", "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"],
-["2026-10-21", "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust", "Anthropic", "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"],
-["2026-10-18", "Investing in the public benefit", "Anthropic", "https://www.anthropic.com/news/public-benefit-fund"],
-["2026-10-15", "An update on independent evaluators", "Anthropic", "https://www.anthropic.com/news/an-update-on-independent-evaluators"]
+["2026-10-27", "Expanding our partnership with GSA to bring Claude to all levels of government", "Anthropic", "https://www.anthropic.com/news/expanding-partnership-gsa"]
 ]}
