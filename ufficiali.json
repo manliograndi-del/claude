@@ -1,10 +1,14 @@
 {"righe":[
+["2026-12-15", "Claude Code arriva alla versione 2.1.347", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
+["2026-12-14", "Plugins API is now generally available", "changelog", "https://claude.com/changelog/plugins-api-is-generally-available"],
 ["2026-12-14", "Move chats into projects", "changelog", "https://claude.com/changelog/move-chats-into-projects"],
 ["2026-12-14", "Model router now available in beta", "changelog", "https://claude.com/changelog/auto-model-router-beta"],
+["2026-12-14", "Home is now available in Organization settings", "changelog", "https://claude.com/changelog/home-in-organization-settings"],
+["2026-12-14", "Claude Design is now built into Claude", "changelog", "https://claude.com/changelog/claude-design-built-into-claude"],
 ["2026-12-14", "Ask Claude for a Home Screen widget", "changelog", "https://claude.com/changelog/home-screen-widgets-from-claude"],
-["2026-12-13", "Claude Code arriva alla versione 2.1.346", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-13", "Ask about your VS Code terminal", "changelog", "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"],
 ["2026-12-12", "Also shipped this week: December 7–11", "changelog", "https://claude.com/changelog/also-shipped-december-7-2026"],
+["2026-12-11", "Tags on chats and sessions are now in beta", "changelog", "https://claude.com/changelog/tags-on-chats-and-sessions-beta"],
 ["2026-12-11", "Request full Microsoft 365 files", "changelog", "https://claude.com/changelog/request-full-microsoft-365-files"],
 ["2026-12-11", "Dispatch in Claude Cowork is now retired", "changelog", "https://claude.com/changelog/dispatch-is-now-retired"],
 ["2026-12-11", "Claude status page uptime now measured by successful requests", "changelog", "https://claude.com/changelog/status-page-uptime-from-requests"],
@@ -34,9 +38,5 @@
 ["2026-12-04", "Measuring model capabilities for pacing the frontier", "Anthropic", "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"],
 ["2026-12-02", "Joint statement on transition to post-quantum cryptography", "Anthropic", "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"],
 ["2026-11-20", "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement", "Anthropic", "https://www.anthropic.com/news/ipo-close"],
-["2026-11-18", "Anthropic prices initial public offering", "Anthropic", "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"],
-["2026-11-10", "Anthropic launches roadshow for proposed initial public offering", "Anthropic", "https://www.anthropic.com/news/roadshow-launch"],
-["2026-11-09", "Introducing Claude Fable 5.2 and Claude Mythos 5.2", "Anthropic", "https://www.anthropic.com/claude-fable-and-mythos-5-2"],
-["2026-10-28", "AI for Science expands to foundations and research institutions", "Anthropic", "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"],
-["2026-10-27", "Expanding our partnership with GSA to bring Claude to all levels of government", "Anthropic", "https://www.anthropic.com/news/expanding-partnership-gsa"]
+["2026-11-18", "Anthropic prices initial public offering", "Anthropic", "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"]
 ]}
