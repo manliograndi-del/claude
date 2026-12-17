@@ -1,5 +1,8 @@
 {"righe":[
-["2026-12-17", "Claude Code arriva alla versione 2.1.351", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
+["2026-12-17", "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers", "changelog", "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta"],
+["2026-12-17", "Introducing Claude Conjectures", "Anthropic", "https://www.anthropic.com/conjectures"],
+["2026-12-17", "Dictate with quick write", "changelog", "https://claude.com/changelog/dictate-with-quick-write"],
+["2026-12-17", "Claude Code arriva alla versione 2.1.352", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-16", "You can now send and save files with managed MCP servers", "changelog", "https://claude.com/changelog/desktop-3p-mcp-file-transfers"],
 ["2026-12-16", "Sign in to plugins with your Claude account", "changelog", "https://claude.com/changelog/sign-in-with-claude-is-now-available"],
 ["2026-12-16", "Security center now covers Claude for Microsoft 365", "changelog", "https://claude.com/changelog/security-center-covers-microsoft-365"],
@@ -35,8 +38,5 @@
 ["2026-12-10", "Organization settings has a new menu", "changelog", "https://claude.com/changelog/new-menu-in-organization-settings"],
 ["2026-12-10", "Claude Duet is out of research preview", "changelog", "https://claude.com/changelog/claude-duet-out-of-research-preview"],
 ["2026-12-10", "Claude Desktop adds new AWS and Google Cloud providers", "changelog", "https://claude.com/changelog/desktop-two-new-inference-providers"],
-["2026-12-10", "Admin API for project tags is now available", "changelog", "https://claude.com/changelog/project-tags-admin-api-beta"],
-["2026-12-10", "Accept artifact invites with your existing Claude account", "changelog", "https://claude.com/changelog/accept-artifact-invites-existing-account"],
-["2026-12-09", "Unified Claude now works with your own encryption keys", "changelog", "https://claude.com/changelog/unified-claude-works-with-cmek"],
-["2026-12-09", "Security Center is now generally available", "changelog", "https://claude.com/changelog/security-center-is-generally-available"]
+["2026-12-10", "Admin API for project tags is now available", "changelog", "https://claude.com/changelog/project-tags-admin-api-beta"]
 ]}
