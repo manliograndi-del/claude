@@ -1,4 +1,5 @@
 {"righe":[
+["2026-12-17", "Claude Code arriva alla versione 2.1.351", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-16", "You can now send and save files with managed MCP servers", "changelog", "https://claude.com/changelog/desktop-3p-mcp-file-transfers"],
 ["2026-12-16", "Sign in to plugins with your Claude account", "changelog", "https://claude.com/changelog/sign-in-with-claude-is-now-available"],
 ["2026-12-16", "Security center now covers Claude for Microsoft 365", "changelog", "https://claude.com/changelog/security-center-covers-microsoft-365"],
@@ -7,7 +8,6 @@
 ["2026-12-16", "MCP tunnels are now generally available on Claude Enterprise", "changelog", "https://claude.com/changelog/mcp-tunnels-is-generally-available"],
 ["2026-12-16", "Claude for Word now lists its redlines in one place", "changelog", "https://claude.com/changelog/claude-for-word-redlining"],
 ["2026-12-16", "Claude for PowerPoint now builds slides in parallel", "changelog", "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"],
-["2026-12-16", "Claude Code arriva alla versione 2.1.349", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-16", "Advancing the Model Hardware Standard with Arm", "Anthropic", "https://www.anthropic.com/news/model-hardware-standard-arm"],
 ["2026-12-15", "Voice conversations in Claude Code", "changelog", "https://claude.com/changelog/voice-conversations-in-claude-code"],
 ["2026-12-15", "Salesforce in Claude is now generally available", "changelog", "https://claude.com/changelog/salesforce-in-claude-is-generally-available"],
