@@ -1,9 +1,13 @@
 {"righe":[
 ["2026-12-18", "You can now enter PINs and API keys in a secure form", "changelog", "https://claude.com/changelog/secure-form-pins-and-api-keys"],
+["2026-12-18", "Transfer files with connectors", "changelog", "https://claude.com/changelog/files-now-work-with-connectors"],
 ["2026-12-18", "The self-hosted Agent Proxy for Claude Code is now available in beta", "changelog", "https://claude.com/changelog/proxy-for-self-hosted-claude-code"],
 ["2026-12-18", "Saved logins for Claude's browser tasks", "changelog", "https://claude.com/changelog/saved-logins-for-browser-tasks"],
 ["2026-12-18", "Project tags is now generally available", "changelog", "https://claude.com/changelog/project-tags-is-now-generally-available"],
+["2026-12-18", "Privacy mode for Personal Finance is now available", "changelog", "https://claude.com/changelog/personal-finance-privacy-mode"],
 ["2026-12-18", "Have Claude find verification codes on Team plans", "changelog", "https://claude.com/changelog/claude-finds-verification-codes"],
+["2026-12-18", "Expanding our safeguards on AI research", "Anthropic", "https://www.anthropic.com/news/expanding-safeguards-ai-research"],
+["2026-12-18", "Claude can now see images returned through the MCP connector", "changelog", "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"],
 ["2026-12-18", "Claude Code arriva alla versione 2.1.353", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-18", "Auto mode changes on February 16, 2027", "changelog", "https://claude.com/changelog/auto-mode-changes-february-16"],
 ["2026-12-17", "Usage and estimated spend views are now available in Claude for Government", "changelog", "https://claude.com/changelog/government-usage-and-spend-views"],
@@ -34,9 +38,5 @@
 ["2026-12-15", "MCP events are now in beta in Claude Code", "changelog", "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"],
 ["2026-12-15", "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine", "Anthropic", "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"],
 ["2026-12-15", "Design and Slides are now generally available in Claude Desktop on 3P", "changelog", "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"],
-["2026-12-15", "Claude profiles now available on Max plans", "changelog", "https://claude.com/changelog/claude-profiles-on-max-plans"],
-["2026-12-15", "/buddy is back", "changelog", "https://claude.com/changelog/buddy-is-now-available-in-claude-code"],
-["2026-12-14", "Plugins API is now generally available", "changelog", "https://claude.com/changelog/plugins-api-is-generally-available"],
-["2026-12-14", "Move chats into projects", "changelog", "https://claude.com/changelog/move-chats-into-projects"],
-["2026-12-14", "Model router now available in beta", "changelog", "https://claude.com/changelog/auto-model-router-beta"]
+["2026-12-15", "Claude profiles now available on Max plans", "changelog", "https://claude.com/changelog/claude-profiles-on-max-plans"]
 ]}
