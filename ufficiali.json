@@ -1,4 +1,5 @@
 {"righe":[
+["2026-12-19", "Also shipped this week: December 14–18", "changelog", "https://claude.com/changelog/also-shipped-december-14-2026"],
 ["2026-12-18", "You can now enter PINs and API keys in a secure form", "changelog", "https://claude.com/changelog/secure-form-pins-and-api-keys"],
 ["2026-12-18", "Transfer files with connectors", "changelog", "https://claude.com/changelog/files-now-work-with-connectors"],
 ["2026-12-18", "The self-hosted Agent Proxy for Claude Code is now available in beta", "changelog", "https://claude.com/changelog/proxy-for-self-hosted-claude-code"],
@@ -37,6 +38,5 @@
 ["2026-12-15", "SSH sessions in Claude Desktop are now generally available", "changelog", "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"],
 ["2026-12-15", "Policy principles for embedding independent evaluators in frontier AI companies", "Anthropic", "https://www.anthropic.com/news/policy-principles-embedded-evaluators"],
 ["2026-12-15", "MCP events are now in beta in Claude Code", "changelog", "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"],
-["2026-12-15", "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine", "Anthropic", "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"],
-["2026-12-15", "Design and Slides are now generally available in Claude Desktop on 3P", "changelog", "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"]
+["2026-12-15", "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine", "Anthropic", "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"]
 ]}
