@@ -1,4 +1,5 @@
 {"righe":[
+["2026-12-22", "Projects can now message each other", "changelog", "https://claude.com/changelog/projects-can-message-each-other"],
 ["2026-12-22", "Claude Code arriva alla versione 2.1.355", "registro delle versioni", "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"],
 ["2026-12-21", "You can now choose a model and effort level in Claude Duet", "changelog", "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"],
 ["2026-12-21", "Updating Claude’s constitution", "Anthropic", "https://www.anthropic.com/news/updating-claudes-constitution"],
@@ -37,6 +38,5 @@
 ["2026-12-17", "Claude Motion is now generally available", "changelog", "https://claude.com/changelog/claude-motion-is-now-generally-available"],
 ["2026-12-17", "Claude Data certified queries and live sharing now generally available", "changelog", "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga"],
 ["2026-12-16", "You can now send and save files with managed MCP servers", "changelog", "https://claude.com/changelog/desktop-3p-mcp-file-transfers"],
-["2026-12-16", "Sign in to plugins with your Claude account", "changelog", "https://claude.com/changelog/sign-in-with-claude-is-now-available"],
-["2026-12-16", "Security center now covers Claude for Microsoft 365", "changelog", "https://claude.com/changelog/security-center-covers-microsoft-365"]
+["2026-12-16", "Sign in to plugins with your Claude account", "changelog", "https://claude.com/changelog/sign-in-with-claude-is-now-available"]
 ]}
